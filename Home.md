@@ -1,1 +1,5 @@
-Welcome to the neurons wiki!
+[Home.md]
+
+# Rust Documentation
+
+- [Crate Index](crate/index.html)
