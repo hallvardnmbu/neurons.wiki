@@ -1,1 +1,1 @@
-[h](doc/neurons/index.html)
+[h](doc/doc/neurons/index.html)
