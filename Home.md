@@ -2,4 +2,5 @@
 
 # Rust Documentation
 
-- [Crate Index](neurons/index.html)
+- [Crate Index](index.html)
+- [Neurons Documentation](neurons/index.html)
