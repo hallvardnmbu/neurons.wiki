@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["add_inplace","dot","mul","mul_scalar","mul_scalar_tensor","sub_inplace","sub_inplace_tensor"]};

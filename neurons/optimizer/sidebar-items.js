@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Optimizer"],"struct":["Adam","AdamW","RMSprop","SGD","SGDM"]};

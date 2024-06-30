@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Activation","Function"],"struct":["LeakyReLU","Linear","ReLU","Sigmoid","Softmax","Tanh"]};

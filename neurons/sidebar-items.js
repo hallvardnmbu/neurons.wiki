@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"macro":["assert_eq_data","assert_eq_shape"],"mod":["activation","algebra","convolution","dense","feedforward","objective","optimizer","plot","random","tensor"]};
